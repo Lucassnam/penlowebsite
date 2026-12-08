@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { ContainerScroll } from "@/components/ui/container-scroll-animation";
-import { IpadSlides } from "@/components/pen/IpadSlides";
+import { AppScreens } from "@/components/pen/AppScreens";
 
 const rise = {
   initial: { opacity: 0, y: 24 },
@@ -115,7 +115,7 @@ export function Hero() {
             </motion.h1>
           }
         >
-          {(progress) => <IpadSlides progress={progress} />}
+          {(progress) => <AppScreens progress={progress} />}
         </ContainerScroll>
 
         {/* the other half of the sentence, kept close to the device */}
